@@ -1,6 +1,6 @@
 # Math Visualized
 
-This repository contains Python/Manim animations visualizing various mathematical concepts. 
+This repository/file contains Python/Manim animations visualizing various mathematical concepts. 
 
 ## 📂 Repository Structure
 *   `_011quadratic_portrait.py`: Visualizing quadratic equations (Portrait format).
