@@ -19,7 +19,7 @@ uv run python -m manim -pqh -r 1080,1920 <filename.py> <SceneName>
 Modular **Manim Community** scenes illustrating 3D vector representation, unit vectors and direction cosines, and the 3D dot product—built with a **silent-first layout workflow** (tuning framing, safe margins, upright 3D labels, and camera angles before layering voiceovers).
 
 ## Watch on YouTube
-* **YouTube Channel:** *[Insert Your YouTube Channel URL or @Handle Here — e.g. https://www.youtube.com/@YourChannelHandle]*
+* **YouTube Channel:** *[https://www.youtube.com/@X_Plane_it]*
 
 ---
 
